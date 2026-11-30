@@ -5,7 +5,6 @@
 8+ years of Arabic and English voice-over. Brand work includes Mars, Fawry, Bosta and HANIMEX.
 
 - Portfolio: https://zakstudiopro.github.io/
-- Website: https://zakstudio.pro
 - Demos: https://soundcloud.com/zakstudiopro
 - About: https://about.me/khaledzaki
 - All links: https://linktr.ee/khaledzakivo
